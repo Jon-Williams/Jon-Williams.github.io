@@ -1,13 +1,13 @@
-theme: theme: jekyll-theme-minimal
 title: Jonathan Williams
+author: Jonathan Williams
+email: jwilliams16@ufl.edu
 description: Test
-lsi: false
-safe: true
-source: [your repo's top level directory]
-incremental: false
-highlighter: rouge
-gist:
-  noscript: false
-kramdown:
-  math_engine: mathjax
-  syntax_highlighter: rouge
+
+theme: jekyll-theme-minimal
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
