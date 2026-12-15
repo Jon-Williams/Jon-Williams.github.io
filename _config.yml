@@ -6,7 +6,6 @@ description: Test
 theme: jekyll-theme-minimal
 
 exclude:
-  - README.md
   - Gemfile
   - Gemfile.lock
   - node_modules
