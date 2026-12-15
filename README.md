@@ -3,8 +3,6 @@ layout: default
 permalink: /
 ---
 
-# Jon-Williams.github.io
-
 ## Education
 
 **M.S. and B.S. in Biomedical Engineering**, Florida International University, Miami, FL
