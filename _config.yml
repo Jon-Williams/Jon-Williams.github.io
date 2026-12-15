@@ -4,6 +4,24 @@ author: Jonathan Williams Ramirez
 url: "https://jon-williams.github.io"
 
 theme: jekyll-theme-minimal
+logo: assets/headshot.jpg
+
+# Sidebar links, shown in this order. Uncomment a link and fill it in to add it.
+links:
+  - name: LinkedIn
+    url: https://www.linkedin.com/in/jonathanwilliams001/
+  - name: Google Scholar
+    url: https://scholar.google.com/citations?user=tMzb03cAAAAJ&hl=en
+  - name: GitHub
+    url: https://github.com/Jon-Williams
+  - name: ORCID
+    url: https://orcid.org/0009-0008-8645-5773
+  - name: Lab website (LEMoN)
+    url: https://lemon.martinos.org/
+  - name: Email
+    url: mailto:jwilliams16@ufl.edu
+  # - name: Resume (PDF)
+  #   url: /assets/resume.pdf
 
 exclude:
   - Gemfile
