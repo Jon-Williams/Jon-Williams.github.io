@@ -30,12 +30,36 @@ Biomedical engineer and computer scientist with over four years in an imaging la
 
 ## Publications
 
-1. **Williams Ramirez, J.**, Zemlyanker, D., Deden-Binder, L., Herisse, R., Garcia Pallares, E., Gopinath, K., Gazula, H., Mount, C., Kozanno, L. N., Marshall, M. S., & Connors, T. R. (2026). A public generalizable AI tool for automated segmentation of coronal brain tissue slabs for 3D neuropathology. *PLOS ONE*, accepted for publication.
-2. Iglesias, J. E., Johnson, I. P., **Williams Ramirez, J.**, Zemlyanker, D., Tian, L., Gopinath, K., Olchanyi, M., Farnan, A. D., Demopoulos, A., Rosen, M. S., & Sheth, K. N. (2026). On the accuracy of image registration in portable low-field 3D brain MRI. *Scientific Reports*, in press. https://doi.org/10.1038/s41598-026-63646-1
-3. Gopinath, K., Sorby-Adams, A., **Williams Ramirez, J.**, Zemlyanker, D., Guo, J., Hunt, D., Mac Donald, C. L., Keene, C. D., Coalson, T., Glasser, M. F., & Van Essen, D. (2025). From Low Field to High Value: Robust Cortical Mapping from Low-Field MRI. *Human Brain Mapping*, 47(7), e70515.
-4. Gazula, H., Tregidgo, H. F. J., Billot, B., Balbastre, Y., **Williams Ramirez, J.**, Herisse, R., Deden-Binder, L. J., Casamitjana, A., Melief, E. J., Latimer, C. S., & Kilgore, M. D. (2024). Machine learning of dissection photographs and surface scanning for quantitative 3D neuropathology. *eLife*, 12, RP91398.
-5. **Williams Ramirez, J.**, Maria, A. A., Katsenovich, Y., Kandel, S., Boglaienko, D., Emerson, H. P., & Levitskaia, T. G. (2024). Competitive reduction of pertechnetate and chromate in radioactive waste streams via zero-valent iron. *ACS Earth and Space Chemistry*, 8(4), 712–722.
-6. Katsenovich, Y. P., Maria, A. A., **Williams Ramirez, J.**, Kandel, S., Boglaienko, D., Emerson, H. P., & Levitskaia, T. G. (2023). Reductive removal of pertechnetate and chromate by zero valent iron under variable ionic strength conditions. *Journal of Hazardous Materials*, 445, 130546.
+### Journal articles
+
+1. **Williams Ramirez, J.**, Zemlyanker, D., Deden-Binder, L., Herisse, R., Garcia Pallares, E., Gopinath, K., Gazula, H., Mount, C., Kozanno, L. N., Marshall, M. S., & Connors, T. R. (2026). A public generalizable AI tool for automated segmentation of coronal brain tissue slabs for 3D neuropathology. *PLOS ONE*, accepted for publication. [doi:10.1371/journal.pone.0355740](https://doi.org/10.1371/journal.pone.0355740)
+2. Crespo-Aguirre, M., **Williams Ramirez, J.**, Zemlyanker, D., Hu, X., Deden-Binder, L. J., Herisse, R., Montine, M., Connors, T. R., Mount, C., MacDonald, C. L., Keene, C. D., et al. (2026). Improving neuropathological reconstruction fidelity via AI slice imputation. *Acta Neuropathologica Communications*. [doi:10.1186/s40478-026-02451-3](https://doi.org/10.1186/s40478-026-02451-3)
+3. Iglesias, J. E., Johnson, I. P., **Williams Ramirez, J.**, Zemlyanker, D., Tian, L., Gopinath, K., Olchanyi, M., Farnan, A. D., Demopoulos, A., Rosen, M. S., & Sheth, K. N. (2026). On the accuracy of image registration in portable low-field 3D brain MRI. *Scientific Reports*, in press. [doi:10.1038/s41598-026-63646-1](https://doi.org/10.1038/s41598-026-63646-1)
+4. Gopinath, K., Sorby-Adams, A., **Williams Ramirez, J.**, Zemlyanker, D., Guo, J., Hunt, D., Mac Donald, C. L., Keene, C. D., Coalson, T., Glasser, M. F., & Van Essen, D. (2025). From Low Field to High Value: Robust Cortical Mapping from Low-Field MRI. *Human Brain Mapping*, 47(7), e70515. [doi:10.1002/hbm.70515](https://doi.org/10.1002/hbm.70515)
+5. Gazula, H., Tregidgo, H. F. J., Billot, B., Balbastre, Y., **Williams Ramirez, J.**, Herisse, R., Deden-Binder, L. J., Casamitjana, A., Melief, E. J., Latimer, C. S., & Kilgore, M. D. (2024). Machine learning of dissection photographs and surface scanning for quantitative 3D neuropathology. *eLife*, 12, RP91398. [doi:10.7554/eLife.91398](https://doi.org/10.7554/eLife.91398)
+6. **Williams Ramirez, J.**, Maria, A. A., Katsenovich, Y., Kandel, S., Boglaienko, D., Emerson, H. P., & Levitskaia, T. G. (2024). Competitive reduction of pertechnetate and chromate in radioactive waste streams via zero-valent iron. *ACS Earth and Space Chemistry*, 8(4), 712–722. [doi:10.1021/acsearthspacechem.3c00324](https://doi.org/10.1021/acsearthspacechem.3c00324)
+7. Katsenovich, Y. P., Maria, A. A., **Williams Ramirez, J.**, Kandel, S., Boglaienko, D., Emerson, H. P., & Levitskaia, T. G. (2023). Reductive removal of pertechnetate and chromate by zero valent iron under variable ionic strength conditions. *Journal of Hazardous Materials*, 445, 130546. [doi:10.1016/j.jhazmat.2022.130546](https://doi.org/10.1016/j.jhazmat.2022.130546)
+
+### Conference papers
+
+1. Zhou, Z., Li, J., **Williams, J.**, Fischl, B., & Aganj, I. (2026). Deep-Learning Cortical Registration Guided by Structural and Diffusion MRI and Connectivity. *IEEE International Symposium on Biomedical Imaging (ISBI)*. [doi:10.1109/ISBI61048.2026.11515487](https://doi.org/10.1109/isbi61048.2026.11515487)
+2. Blasco Fernandez, P., Gopinath, K., **Williams Ramirez, J.**, Herisse, R., Deden-Binder, L. J., Zemlyanker, D., Connors, T., Kozanno, L., Oakley, D., Hyman, B., Young, S. I., & Iglesias, J. E. (2024). Pseudo-rendering for Resolution and Topology-Invariant Cortical Parcellation. *Lecture Notes in Computer Science*, 15242, 74–84. [doi:10.1007/978-3-031-73290-4_8](https://doi.org/10.1007/978-3-031-73290-4_8)
+
+### Preprints
+
+1. Hossain, T., Roberts, A. G., Olchanyi, M., **Williams Ramirez, J.**, Brandstätter, S., & Iglesias, J. E. (2026). Fast Anatomy-Aware Diffeomorphic Augmentation for Brain MRI. *arXiv*. [arXiv:2611.31524](https://arxiv.org/abs/2611.31524)
+2. Roberts, A. G., Hossain, T., Olchanyi, M., Brandstätter, S., **Williams Ramirez, J.**, Lawry Aguila, A., Rosen, M., Sorby-Adams, A., Kimberly, W. T., & Iglesias, J. E. (2026). Pathology Randomization for Synthetic Priors and Zero-Shot Detection. *arXiv*. [arXiv:2611.21975](https://arxiv.org/abs/2611.21975)
+3. Hu, X., Liu, P., Zemlyanker, D., **Williams Ramirez, J.**, Puonti, O., & Iglesias, J. E. (2025). Learning to Upscale 3D Segmentations in Neuroimaging. *arXiv*. [arXiv:2505.21697](https://arxiv.org/abs/2505.21697)
+4. Tian, L., **Williams Ramirez, J.**, Zemlyanker, D., Deden-Binder, L. J., Herisse, R., Connors, T. R., Montine, M., Huszar, I. N., Zöllei, L., Young, S. I., Mac Donald, C., et al. (2025). Reference-Free 3D Reconstruction of Brain Dissection Slabs via Learned Atlas Coordinates. *arXiv*. [arXiv:2503.09963](https://arxiv.org/abs/2503.09963)
+
+### Thesis
+
+1. **Williams Ramirez, J.** (2021). *Competitive Reductive Removal of Chromate and Pertechnetate via Zero-valent Iron* [Thesis, Florida International University]. [doi:10.25148/etd.FIDC009709](https://doi.org/10.25148/etd.fidc009709)
+
+### Datasets
+
+1. Crespo Aguirre, M., **Williams Ramirez, J.**, Zemlyanker, D., Hu, X., Deden-Binder, L. J., Herisse, R., Montine, M., Connors, T. R., Mount, C., MacDonald, C. L., Keene, C. D., et al. (2026). 3d photo reconstruciton of dissection photographs [Dataset]. *OpenNeuro*. [doi:10.18112/openneuro.ds007975.v1.0.0](https://doi.org/10.18112/openneuro.ds007975.v1.0.0)
+2. Crespo, M., Zemlyanker, D., **Williams Ramirez, J.**, Hu, X., Deden-Binder, L., Herisse, R., Connors Stewart, T., Mount, C., Keene, C. D., Latimer, C., Oakley, D., et al. (2026). Improving Neuropathological Reconstruction Fidelity via AI Slice Imputation – UW Dataset [Dataset]. *Zenodo*. [doi:10.5281/zenodo.22214830](https://doi.org/10.5281/zenodo.22214830)
 
 ## Experience
 
